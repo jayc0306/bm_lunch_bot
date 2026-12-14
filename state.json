@@ -51,7 +51,7 @@
       "고구마맛탕"
     ]
   },
-  "naver_alert": "2026-11-17",
+  "naver_alert": "2026-12-14",
   "naver_read": [
     "https://ldb-phinf.pstatic.net/20261016_94/17921201705757hyg8_JPEG/edited-1792120169792-0.jpg",
     "https://ldb-phinf.pstatic.net/20261008_218/1791426025445KhNA4_JPEG/edited-1791426024734-0.jpg",
@@ -117,6 +117,7 @@
     "2026-12-08": true,
     "2026-12-09": true,
     "2026-12-10": true,
-    "2026-12-11": true
+    "2026-12-11": true,
+    "2026-12-14": true
   }
 }
